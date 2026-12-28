@@ -1,6 +1,6 @@
 I build AI agents and complete software products with Claude Code, and I run them for real users.
 
-**[Champ](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)**: an AI that taught itself Mario Kart Wii. It won 44 of 45 full races against the game's hardest computer opponents, starting from last place. The page has a race you can watch, how it learned, and what it can't do.
+**[Champ](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)**: an AI that taught itself to drive in Mario Kart Wii. It wins 98% of its races from last place against the game's Hard racers. The page shows it racing, how its neural network makes each decision, and where it still loses.
 
 [![The Champ page: Funky Kong doing a wheelie on the Flame Runner above the Earth, next to "It wins 98% of its races from last place"](champ.png)](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)
 
