@@ -2,7 +2,7 @@ I build AI agents and complete software products with Claude Code, and I run the
 
 **[Champ](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)**: an AI that taught itself Mario Kart Wii. It won 44 of 45 full races against the game's hardest computer opponents, starting from last place. The page has a race you can watch, how it learned, and what it can't do.
 
-[![The Champ page, with a race playing](champ.png)](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)
+[![The Champ page: Funky Kong doing a wheelie on the Flame Runner above the Earth, next to "It wins 98% of its races from last place"](champ.png)](https://claude.ai/artifact/5MpKMcCcbumKMWUHTC2K6b)
 
 **OBLITERATE MKW** (closed source): a live online platform for Mario Kart Wii with about 170 ranked players.
 - The game mod, matchmaking and ranking server, race server, website and Discord bot
